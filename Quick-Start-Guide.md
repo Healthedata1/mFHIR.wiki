@@ -1,10 +1,10 @@
 # Welcome to the OMH To FHIR Quick-Start Guide
 
 - [Introduction](#quick-start-mapping-guide-for-mapping-omh-schema-mappings-to-fhir-elements)
-- [OMH Header to FHIR Observation Mapping]()
-- [OMH Heart Rate Datapoint to FHIR Observation Mapping]()
-- [OMH Body Temperature DataPoint to FHIR Observation Mapping]()
-- [OMH BloodGlucose DataPoint to FHIR Observation Mapping]()
+- [OMH Header to FHIR Observation Mapping](#omh-header-to-fhir-observation-detailed-mapping)
+- [OMH Heart Rate Datapoint to FHIR Observation Mapping](#omh-heartrate-datapoint-to-fhir-observation-detailed-mapping)
+- [OMH Body Temperature DataPoint to FHIR Observation Mapping](#omh-body-temperature-datapoint-to-fhir-observation-detailed-mapping)
+- [OMH Blood Glucose DataPoint to FHIR Observation Mapping](#omh-blood-glucose-datapoint-to-fhir-observation-detailed-mapping)
 
 
 ## Quick Start Mapping Guide For Mapping OMH Schema Mappings to FHIR Elements
