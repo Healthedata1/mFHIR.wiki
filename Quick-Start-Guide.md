@@ -1,5 +1,9 @@
 # Welcome to the OMH To FHIR Quick-Start Guide
 
+* auto-gen TOC:
+{:toc}
+
+
 
 ## Quick Start Mapping Guide For Mapping OMH Schema Mappings to FHIR Elements
 
