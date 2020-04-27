@@ -1,8 +1,10 @@
 # Welcome to the OMH To FHIR Quick-Start Guide
 
-* auto-gen TOC:
-{:toc}
-
+- [Introduction](#quick-start-mapping-guide-for-mapping-omh-schema-mappings-to-fhir-elements)
+- [OMH Header to FHIR Observation Mapping]()
+- [OMH Heart Rate Datapoint to FHIR Observation Mapping]()
+- [OMH Body Temperature DataPoint to FHIR Observation Mapping]()
+- [OMH BloodGlucose DataPoint to FHIR Observation Mapping]()
 
 
 ## Quick Start Mapping Guide For Mapping OMH Schema Mappings to FHIR Elements
