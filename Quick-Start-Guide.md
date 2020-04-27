@@ -8,7 +8,7 @@
 - [OMH Heart Rate DataPoint to FHIR Observation Mapping](#omh-heartrate-datapoint-to-fhir-observation-detailed-mapping)
 - [OMH Body Temperature DataPoint to FHIR Observation Mapping](#omh-body-temperature-datapoint-to-fhir-observation-detailed-mapping)
 - [OMH Blood Glucose DataPoint to FHIR Observation Mapping](#omh-blood-glucose-datapoint-to-fhir-observation-detailed-mapping)
--[PUUNCHLIST(#punchlist)
+- [PUNCHLIST(#punchlist)
 
 
 ## Quick Start Mapping Guide For Mapping OMH Schema Mappings to FHIR Elements
