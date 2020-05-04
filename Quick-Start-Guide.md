@@ -654,6 +654,8 @@ to make this this FHIR Observation when combine with the OMH Header
       1. sample code
    - validate examples to FHIR R4
    -  source documentation is all in markdown - consider other documentation toolilng like makedocs or Jekyll for better formatting
+ - wait for updates to Schema before completing.
+
 
 
 ---
